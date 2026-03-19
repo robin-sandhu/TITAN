@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include CITATION.cff
+recursive-include knowledge_base *.json *.json.gz
+recursive-include docs *.md
+recursive-include config *.toml *.yml
+include config/environment.yml
+include docker/Dockerfile
+include .flake8
+include .dockerignore
+include .gitignore

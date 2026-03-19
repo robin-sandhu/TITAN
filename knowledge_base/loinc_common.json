@@ -1,0 +1,87 @@
+{
+  "2951-2": {
+    "d": "Sodium [Moles/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "2823-3": {
+    "d": "Potassium [Moles/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "2093-3": {
+    "d": "Cholesterol [Mass/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "2085-9": {
+    "d": "HDL Cholesterol [Mass/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "13457-7": {
+    "d": "LDL Cholesterol [Mass/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "2345-7": {
+    "d": "Glucose [Mass/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "4548-4": {
+    "d": "Hemoglobin A1c/Hemoglobin.total in Blood",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "3094-0": {
+    "d": "Urea nitrogen [Mass/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "2160-0": {
+    "d": "Creatinine [Mass/volume] in Serum or Plasma",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "718-7": {
+    "d": "Hemoglobin [Mass/volume] in Blood",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "6690-2": {
+    "d": "Leukocytes [#/volume] in Blood",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "777-3": {
+    "d": "Platelets [#/volume] in Blood",
+    "t": "LAB",
+    "sys": "LOINC"
+  },
+  "8480-6": {
+    "d": "Systolic blood pressure",
+    "t": "BIOMETRIC",
+    "sys": "LOINC"
+  },
+  "8462-4": {
+    "d": "Diastolic blood pressure",
+    "t": "BIOMETRIC",
+    "sys": "LOINC"
+  },
+  "39156-5": {
+    "d": "Body mass index (BMI) [Ratio]",
+    "t": "BIOMETRIC",
+    "sys": "LOINC"
+  },
+  "8302-2": {
+    "d": "Body height",
+    "t": "BIOMETRIC",
+    "sys": "LOINC"
+  },
+  "29463-7": {
+    "d": "Body weight",
+    "t": "BIOMETRIC",
+    "sys": "LOINC"
+  }
+}

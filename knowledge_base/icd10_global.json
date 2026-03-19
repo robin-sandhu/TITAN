@@ -1,0 +1,202 @@
+{
+  "A00": {
+    "d": "Cholera",
+    "t": "INFECTIOUS",
+    "sys": "ICD-10"
+  },
+  "A09": {
+    "d": "Infectious gastroenteritis",
+    "t": "INFECTIOUS",
+    "sys": "ICD-10"
+  },
+  "B15": {
+    "d": "Acute hepatitis A",
+    "t": "INFECTIOUS",
+    "sys": "ICD-10"
+  },
+  "B16": {
+    "d": "Acute hepatitis B",
+    "t": "INFECTIOUS",
+    "sys": "ICD-10"
+  },
+  "B18": {
+    "d": "Chronic viral hepatitis",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "B20": {
+    "d": "HIV disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "C18": {
+    "d": "Malignant neoplasm of colon",
+    "t": "ONCOLOGY",
+    "sys": "ICD-10"
+  },
+  "C34": {
+    "d": "Malignant neoplasm of bronchus and lung",
+    "t": "ONCOLOGY",
+    "sys": "ICD-10"
+  },
+  "C50": {
+    "d": "Malignant neoplasm of breast",
+    "t": "ONCOLOGY",
+    "sys": "ICD-10"
+  },
+  "C61": {
+    "d": "Malignant neoplasm of prostate",
+    "t": "ONCOLOGY",
+    "sys": "ICD-10"
+  },
+  "D50": {
+    "d": "Iron deficiency anaemia",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "E10": {
+    "d": "Type 1 diabetes mellitus",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "E11": {
+    "d": "Type 2 diabetes mellitus",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "E66": {
+    "d": "Obesity",
+    "t": "RISK_FACTOR",
+    "sys": "ICD-10"
+  },
+  "E78": {
+    "d": "Disorders of lipoprotein metabolism",
+    "t": "RISK_FACTOR",
+    "sys": "ICD-10"
+  },
+  "F10": {
+    "d": "Alcohol related disorders",
+    "t": "RISK_FACTOR",
+    "sys": "ICD-10"
+  },
+  "F17": {
+    "d": "Nicotine dependence",
+    "t": "RISK_FACTOR",
+    "sys": "ICD-10"
+  },
+  "F32": {
+    "d": "Depressive episode",
+    "t": "MENTAL",
+    "sys": "ICD-10"
+  },
+  "F41": {
+    "d": "Other anxiety disorders",
+    "t": "MENTAL",
+    "sys": "ICD-10"
+  },
+  "G20": {
+    "d": "Parkinson disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "G30": {
+    "d": "Alzheimer disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "G40": {
+    "d": "Epilepsy",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "I10": {
+    "d": "Essential (primary) hypertension",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "I20": {
+    "d": "Angina pectoris",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "I21": {
+    "d": "Acute myocardial infarction",
+    "t": "ACUTE",
+    "sys": "ICD-10"
+  },
+  "I25": {
+    "d": "Chronic ischaemic heart disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "I48": {
+    "d": "Atrial fibrillation and flutter",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "I50": {
+    "d": "Heart failure",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "I63": {
+    "d": "Cerebral infarction",
+    "t": "ACUTE",
+    "sys": "ICD-10"
+  },
+  "I64": {
+    "d": "Stroke, not specified as haemorrhage or infarction",
+    "t": "ACUTE",
+    "sys": "ICD-10"
+  },
+  "J18": {
+    "d": "Pneumonia, organism unspecified",
+    "t": "ACUTE",
+    "sys": "ICD-10"
+  },
+  "J44": {
+    "d": "Other chronic obstructive pulmonary disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "J45": {
+    "d": "Asthma",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "K70": {
+    "d": "Alcoholic liver disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "K74": {
+    "d": "Fibrosis and cirrhosis of liver",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "M17": {
+    "d": "Osteoarthritis of knee",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "M54": {
+    "d": "Dorsalgia",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "N18": {
+    "d": "Chronic kidney disease",
+    "t": "CHRONIC",
+    "sys": "ICD-10"
+  },
+  "Z72.0": {
+    "d": "Tobacco use",
+    "t": "RISK_FACTOR",
+    "sys": "ICD-10"
+  },
+  "Z92": {
+    "d": "Personal history of medical treatment",
+    "t": "HISTORY",
+    "sys": "ICD-10"
+  }
+}

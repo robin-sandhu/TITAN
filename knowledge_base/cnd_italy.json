@@ -1,0 +1,42 @@
+{
+  "A": {
+    "d": "Devices for administration, withdrawal and collection",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "A01": {
+    "d": "Needles and syringes",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "C": {
+    "d": "Devices for respiratory and anaesthesia",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "C01": {
+    "d": "Tracheostomy tubes",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "J": {
+    "d": "Active implantable devices",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "J01": {
+    "d": "Cardiac pacemakers",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "P": {
+    "d": "Prosthetic implants",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  },
+  "Z": {
+    "d": "Instruments for surgery",
+    "t": "DEVICE",
+    "sys": "CND-Italy"
+  }
+}

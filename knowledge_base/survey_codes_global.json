@@ -1,0 +1,52 @@
+{
+  "QN6": {
+    "d": "Smoked cigarettes in past 30 days",
+    "t": "RISK_FACTOR",
+    "sys": "WHO-GSHS"
+  },
+  "QN7": {
+    "d": "Days smoked cigarettes in past 30 days",
+    "t": "RISK_FACTOR",
+    "sys": "WHO-GSHS"
+  },
+  "QN8": {
+    "d": "Number of cigarettes smoked per day",
+    "t": "RISK_FACTOR",
+    "sys": "WHO-GSHS"
+  },
+  "QN24": {
+    "d": "Fruit consumption",
+    "t": "DIET",
+    "sys": "WHO-GSHS"
+  },
+  "QN25": {
+    "d": "Vegetable consumption",
+    "t": "DIET",
+    "sys": "WHO-GSHS"
+  },
+  "_BMI5": {
+    "d": "Computed Body Mass Index",
+    "t": "BIOMETRIC",
+    "sys": "CDC-BRFSS"
+  },
+  "_RFHYPE5": {
+    "d": "High Blood Pressure Calculated Variable",
+    "t": "CHRONIC",
+    "sys": "CDC-BRFSS"
+  },
+  "_RFCHOL": {
+    "d": "High Cholesterol Calculated Variable",
+    "t": "CHRONIC",
+    "sys": "CDC-BRFSS"
+  },
+  "_LTASTH1": {
+    "d": "Lifetime Asthma Calculated Variable",
+    "t": "CHRONIC",
+    "sys": "CDC-BRFSS"
+  },
+  "_SMOKER3": {
+    "d": "Four-Level Smoker Status",
+    "t": "RISK_FACTOR",
+    "sys": "CDC-BRFSS"
+  }
+}

@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  titan:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: titan:latest
+    container_name: titan_app
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/output
+    tty: true
+    stdin_open: true
+    command: python TITAN.py
